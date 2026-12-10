@@ -1,0 +1,13 @@
+# A secret scan before every commit, and lint and format on the code written in 2026.
+repos:
+  - repo: https://github.com/gitleaks/gitleaks
+    rev: v8.30.1
+    hooks:
+      - id: gitleaks
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.17.7
+    hooks:
+      - id: ruff
+        files: ^(check|second-look)/
+      - id: ruff-format
+        files: ^(check|second-look)/

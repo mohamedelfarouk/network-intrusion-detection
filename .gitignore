@@ -1,0 +1,29 @@
+# --- Private local overlay + working files (never in history) ---
+AGENTS.local.md
+CLAUDE.local.md
+_PLAN.md
+_SESSION_NOTES.md
+NEW-PROJECT.md
+docs/HANDOFF-*.md
+docs/private/
+.claude/settings.local.json
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --- Secrets ---
+.env
+
+# --- Python ---
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.ruff_cache/
+
+# --- Data: the dataset is linked, never committed ---
+data/
+*.csv

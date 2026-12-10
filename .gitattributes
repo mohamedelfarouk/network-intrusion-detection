@@ -1,0 +1,4 @@
+# The 2024 files are kept byte for byte: git must never change their line endings.
+notebooks/*.ipynb -text
+*.h5 binary
+*.png binary
