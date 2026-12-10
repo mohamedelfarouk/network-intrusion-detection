@@ -1,3 +1,6 @@
+# Text files are stored with Unix line endings.
+* text=auto eol=lf
+
 # The 2024 files are kept byte for byte: git must never change their line endings.
 notebooks/*.ipynb -text
 *.h5 binary
