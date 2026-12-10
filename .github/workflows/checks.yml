@@ -1,0 +1,38 @@
+# On every push: a secret scan of the whole history, lint on the 2026 code, and a check of the pinned packages
+# for known security problems. The check itself needs the 112 MB dataset, which is not in the repository.
+name: checks
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          fetch-depth: 0
+
+      - name: Secret scan of the whole history
+        uses: gitleaks/gitleaks-action@v3.0.0
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - uses: astral-sh/setup-uv@v10.4.2
+        with:
+          version: "0.11.29"
+
+      - name: The lock file matches pyproject.toml
+        run: uv lock --check
+
+      - name: Lint the 2026 code
+        run: uvx ruff@0.17.7 check check second-look
+
+      - name: Known security problems in the pinned packages
+        # scikit-learn 1.4.0 stays pinned on purpose; its one advisory concerns TfidfVectorizer, which this project
+        # never uses (docs/decision-log.md, DEC-006).
+        run: uv audit --locked --preview-features audit-command --ignore PYSEC-2024-110
