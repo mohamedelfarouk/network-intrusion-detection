@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: software
+title: "Network intrusion detection with AutoKeras"
+abstract: "A bachelor project (2024) at the German University in Cairo: small neural networks, found by AutoKeras, that detect attacks in the NetFlow records of NF-UNSW-NB15, with a check and a second look added in 2026."
+authors:
+  - family-names: "ElFarouk"
+    given-names: "Mohamed"
+    affiliation: "German University in Cairo"
+repository-code: "https://github.com/mohamedelfarouk/network-intrusion-detection"
+license: Apache-2.0
+version: "1.0.0"
+date-released: "2026-12-10"
+keywords:
+  - intrusion detection
+  - AutoKeras
+  - NetFlow
+  - NF-UNSW-NB15
