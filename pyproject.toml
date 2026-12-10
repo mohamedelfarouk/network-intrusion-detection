@@ -1,0 +1,22 @@
+[project]
+name = "network-intrusion-detection"
+version = "1.0.0"
+description = "My bachelor project (2024): network intrusion detection with AutoKeras, with a check and a second look written in 2026."
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "Mohamed Amr" }]
+requires-python = ">=3.10,<3.13"
+# Pinned to the versions that produced check/expected-output.txt and the second look's outputs.
+dependencies = [
+    "h5py==3.10.0",
+    "numpy==1.26.4",
+    "pandas==2.2.0",
+    "scikit-learn==1.4.0",
+]
+
+[tool.uv]
+package = false
+
+[tool.ruff]
+line-length = 120
+extend-exclude = ["notebooks"]

@@ -1,0 +1,11 @@
+NF-UNSW-NB15: 1,623,118 records
+
+Attack or not, as in NF-UNSW3: 162,312 test records
+                  predicted normal   predicted attack
+actual normal              154,323                724
+actual attack                  924              6,341
+attack or not   accuracy 98.98%  precision 89.75%  recall 87.28%  F1 88.50%  AUC as the thesis computed it 0.934
+
+Ten classes, as in NF-UNSW-Multi: 405,780 test records
+Reconnaissance  accuracy 99.72%  precision 90.84%  recall 69.38%  F1 78.67%  AUC as the thesis computed it 0.847
+Exploits        accuracy 98.93%  precision 60.81%  recall 82.86%  F1 70.14%  AUC as the thesis computed it 0.910
