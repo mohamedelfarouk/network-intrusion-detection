@@ -3,7 +3,7 @@ name = "network-intrusion-detection"
 version = "1.0.0"
 description = "My bachelor project (2024): network intrusion detection with AutoKeras, with a check and a second look written in 2026."
 readme = "README.md"
-license = "MIT"
+license = "Apache-2.0"
 authors = [{ name = "Mohamed Amr" }]
 requires-python = ">=3.10,<3.13"
 # Pinned to the versions that produced check/expected-output.txt and the second look's outputs.

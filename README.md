@@ -96,4 +96,4 @@ This was my bachelor project at the German University in Cairo, supervised by Dr
 
 ## Licence
 
-MIT, see [LICENSE](LICENSE).
+Apache License 2.0, see [LICENSE](LICENSE). You may use and change this work freely, for any purpose. Any copy or derived work you share must carry the credit in [NOTICE](NOTICE), which names me and links back to this repository.
